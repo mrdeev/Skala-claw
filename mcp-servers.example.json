@@ -1,0 +1,72 @@
+{
+    "pinecone-mcp-server": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "@pinecone-database/mcp"
+        ],
+        "env": {
+            "PINECONE_API_KEY": "YOUR_PINECONE_API_KEY",
+            "npm_config_cache": "/tmp/npm-cache"
+        }
+    },
+    "supabase-mcp-server": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "@supabase/mcp-server-supabase@latest",
+            "--access-token",
+            "YOUR_SUPABASE_ACCESS_TOKEN"
+        ],
+        "env": {
+            "npm_config_cache": "/tmp/npm-cache"
+        }
+    },
+    "context7": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "@upstash/context7-mcp@latest"
+        ],
+        "env": {
+            "npm_config_cache": "/tmp/npm-cache"
+        }
+    },
+    "apify-mcp-server": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "@apify/actors-mcp-server"
+        ],
+        "env": {
+            "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN",
+            "npm_config_cache": "/tmp/npm-cache"
+        }
+    },
+    "netlify-mcp-server": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "@netlify/mcp"
+        ],
+        "env": {
+            "NETLIFY_AUTH_TOKEN": "YOUR_NETLIFY_AUTH_TOKEN",
+            "NETLIFY_PERSONAL_ACCESS_TOKEN": "YOUR_NETLIFY_PERSONAL_ACCESS_TOKEN",
+            "npm_config_cache": "/tmp/npm-cache"
+        }
+    },
+    "n8n-mcp": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "supergateway",
+            "--streamableHttp",
+            "YOUR_N8N_MCP_URL",
+            "--header",
+            "Authorization: Bearer YOUR_N8N_JWT_TOKEN"
+        ],
+        "env": {
+            "npm_config_cache": "/tmp/npm-cache"
+        }
+    }
+}

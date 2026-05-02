@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment — NEVER commit real secrets
+.env
+
+# MCP server config — contains API keys, use mcp-servers.example.json as template
+mcp-servers.json
+
+# SQLite databases — local state, not meant for version control
+*.db
+*.db-wal
+*.db-shm
+
+# Memory store — contains personal/user data
+memory-store/
+
+# Claude Code local settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Debug / scratch scripts that may contain hardcoded secrets
+debug-apify.js
+
+# n8n exported workflows (may contain credentials)
+*.n8n

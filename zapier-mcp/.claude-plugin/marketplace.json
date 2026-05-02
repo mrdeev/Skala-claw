@@ -1,0 +1,28 @@
+{
+  "name": "zapier-plugins",
+  "owner": {
+    "name": "Zapier",
+    "email": "support@zapier.com"
+  },
+  "metadata": {
+    "description": "Official Zapier plugins — connect your AI to 8,000+ apps via the Model Context Protocol",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "zapier",
+      "source": "./plugins/zapier",
+      "description": "Connect 8,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.",
+      "category": "productivity",
+      "tags": [
+        "zapier",
+        "mcp",
+        "automation",
+        "integrations",
+        "workflow",
+        "ai-actions",
+        "productivity"
+      ]
+    }
+  ]
+}
